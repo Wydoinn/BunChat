@@ -2,7 +2,7 @@
 
 Temporary, private chat rooms powered by Bun and WebSockets.
 
-**Live Demo:** [https://app.bunchat.qd.je/](https://app.bunchat.qd.je/)
+**Live Demo:** [app.bunchat.qd.je](https://app.bunchat.qd.je/)
 
 BunChat is designed for conversations that should disappear. Rooms, messages,
 password hashes, images, and voice notes live only in the server process
